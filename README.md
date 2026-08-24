@@ -29,7 +29,7 @@
 
 ## 🌐 Live Project
 
-<p align="center">healthconnect.org.in
+<p align="center" href="healthconnect.org.in">healthconnect.org.in
 
 ### 🚀 Health Connect
 
