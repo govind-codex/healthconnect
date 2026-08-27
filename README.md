@@ -1,78 +1,85 @@
-# Health Connect(A Biometric, Analytic, Systemic and Emergency Diagnostic Health Platform)
+# # Health Connect(A Biometric, Analytic, Systemic and Emergency Diagnostic Health Platform)
 
-A modern, responsive web application for discovering free health camps, medical checkups, and emergency services in Indore. Designed and developed by **Govind Nagar**.
+HealthCamp Connect is a responsive React application for discovering free health camps, medical checkups, and emergency services in Indore. It also provides demo dashboards for administrators and camp organizers to manage listings.
 
-## 🚀 Features
+## Features
 
-- **Live Camp Discovery**: Real-time listing of active and upcoming health camps.
-- **Smart Filtering**: Filter by area, test types (Blood Pressure, Suger, X-Ray, etc.), and emergency status.
-- **Interactive Maps**: Locate medical camps easily with integrated pigeon-maps.
-- **Emergency Directory**: Quick access to Indore's major helpline numbers and hospital facilities.
-- **Responsive Design**: Optimized for mobile, tablet, and desktop viewing.
-- **Developer Signature**: Premium personalized footer highlighting the creator.
+- Browse approved and upcoming health camps.
+- Filter camps by area, services, and status.
+- View camp locations on an interactive map.
+- Find emergency helplines and nearby hospital information.
+- Use separate organizer and administrator dashboard flows.
+- Add, edit, approve, reject, and delete camp listings in the demo UI.
+- Persist camp changes in the browser with `localStorage`.
+- Use the responsive interface on mobile, tablet, and desktop screens.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Frontend**: React 19, TypeScript, Vite
-- **Styling**: Tailwind CSS 4.0
-- **Animations**: Framer Motion (via `motion/react`)
-- **Icons**: Lucide React
-- **Maps**: Pigeon Maps
+- React 19 and TypeScript
+- Vite 6
+- Tailwind CSS 4
+- Motion for React animations
+- Lucide React icons
+- Pigeon Maps
+- React Router
 
----
+## Getting Started
 
-## 💻 Local Setup Instructions
+### Prerequisites
 
-Follow these steps to run the project on your local machine:
+- Node.js 18 or newer
+- npm
 
-### 1. Prerequisites
+### Install and run
 
-Ensure you have the following installed:
-- [Node.js](https://nodejs.org/) (Recommended: Latest LTS version)
-- [npm](https://www.npmjs.com/) (Comes with Node.js)
+From the project root:
 
-### 2. Clone or Download
-
-If you have Git installed:
-```bash
-git clone <repository-url>
-```
-Alternatively, download the project as a ZIP file and extract it.
-
-### 3. Install Dependencies
-
-Navigate to the project root directory in your terminal and run:
 ```bash
 npm install
-```
-
-### 4. Environment Variables
-
-Create a `.env` file in the root directory and add the following (you can refer to `.env.example`):
-```env
-VITE_GEMINI_API_KEY=your_gemini_api_key_here
-```
-*Note: If the application uses server-side features, you might need to set `GEMINI_API_KEY` without the `VITE_` prefix as well.*
-
-### 5. Run the Development Server
-
-Start the app locally:
-```bash
 npm run dev
 ```
-The app will be available at: **[http://localhost:3000](http://localhost:3000)**
 
-### 6. Build for Production
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To create a production-ready build:
+No environment variables are required for the current demo. Camp data starts from the mock dataset and changes are saved to the browser's local storage.
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server on port 3000. |
+| `npm run build` | Create a production build in `dist/`. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run the TypeScript compiler without emitting files. |
+| `npm run clean` | Remove generated build and server files. |
+
+## Main Routes
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Landing page |
+| `/camps` | Health camp discovery and filtering |
+| `/emergency` | Emergency contacts and facilities |
+| `/about` | About the platform |
+| `/contact` | Contact page |
+| `/login` | Demo role selection |
+| `/admin` | Administrator dashboard |
+| `/organizer` | Organizer dashboard |
+
+The `/admin` and `/organizer` areas are protected demo routes. Use the login page to enter either role; there is no external authentication service in this version.
+
+## Production Build
+
+Create and locally serve a production build with:
+
 ```bash
 npm run build
+npm run preview
 ```
-The build artifacts will be stored in the `/dist` folder.
 
----
+The generated files are written to `dist/`.
 
-## 👤 Author
+## Author
 
 **Govind Nagar**
 - **GitHub**: [github.com/govind-codex](https://github.com/govind-codex)

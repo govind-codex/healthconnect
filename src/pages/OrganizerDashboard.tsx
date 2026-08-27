@@ -154,7 +154,7 @@ const OrganizerDashboard = () => {
               <div className="p-8 border-b border-slate-100 flex items-center justify-between bg-slate-50">
                 <div>
                   <h3 className="text-2xl font-black text-slate-900">{editingCamp ? 'Edit Health Camp' : 'Register New Health Camp'}</h3>
-                  <p className="text-sm text-slate-500 font-medium">Fill in the details to list your free medical camp</p>
+                  <p className="text-sm text-slate-500 font-medium">Fill in the details to list your medical camp</p>
                 </div>
                 <button 
                   onClick={handleToggleForm}
@@ -332,7 +332,7 @@ const CampForm = ({ initialData, onSubmit }: { initialData?: HealthCamp | null, 
         </div>
         <div className="space-y-6">
           <div>
-            <label className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Select Available Free Tests</label>
+            <label className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Select Available Tests</label>
             <div className="flex flex-wrap gap-3">
               {TEST_TYPES.map((test) => (
                 <button

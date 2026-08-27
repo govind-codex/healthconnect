@@ -12,7 +12,7 @@ const About = () => {
             Bridging the Gap in <br className="hidden sm:block" /><span className="text-blue-600">Healthcare Access</span>
           </h1>
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto px-4">
-            HealthCamp Connect is Indore's first dedicated platform for discovering free health camps. 
+            HealthCamp Connect is Indore's first dedicated platform for discovering near health camps. 
             We believe that financial constraints should never stand in the way of basic medical screening.
           </p>
         </div>
@@ -34,7 +34,7 @@ const About = () => {
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6">Our Mission</h2>
               <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                To simplify the discovery of free medical services across Indore by creating a 
+                To simplify the discovery of near medical services across Indore by creating a 
                 transparent platform where hospitals, NGOs, and citizens connect seamlessly. 
                 Our goal is to reach the underserved communities and promote regular health checkups.
               </p>
@@ -45,7 +45,7 @@ const About = () => {
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6">Our Vision</h2>
               <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                We envision an Indore where every citizen is aware of and has access to free 
+                We envision an Indore where every citizen is aware of and has access to 
                 preventative healthcare. We aim to become the standard for community medical 
                 coordination, leveraging technology to save lives and improve health statistics.
               </p>

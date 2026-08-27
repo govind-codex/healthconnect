@@ -130,7 +130,7 @@ const Camps = () => {
               />
               Discovery Engine
             </p>
-            <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight leading-[0.95] mb-6">Discover Free <br className="hidden sm:block" /><span className="text-blue-600">Health Camps</span></h1>
+            <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight leading-[0.95] mb-6">Discover Near <br className="hidden sm:block" /><span className="text-blue-600">Health Camps</span></h1>
             <p className="text-base sm:text-lg text-slate-500 font-medium leading-relaxed">
               Browse through verified health camps organized by trusted medical facilities across Indore.
             </p>

@@ -222,10 +222,10 @@ const TestsSection = () => {
         >
           <motion.div variants={staggerItem} className="text-center md:text-left">
             <p className="text-blue-600 font-bold text-xs sm:text-sm mb-4 uppercase tracking-[0.2em]">Diagnostic Services</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Free Medical <br className="hidden sm:block" />Health Tests</h2>
+            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight"> Near Medical <br className="hidden sm:block" />Health Tests</h2>
           </motion.div>
           <motion.p variants={staggerItem} className="text-slate-500 font-medium max-w-sm text-center md:text-right hidden sm:block">
-            Most of our camps provide these essential diagnostic services completely free of charge to all citizens.
+            Most of our camps provide these essential diagnostic services completely near at your location to all citizens.
           </motion.p>
         </motion.div>
 
@@ -483,7 +483,7 @@ const Landing = () => {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-3xl sm:text-4xl lg:text-6xl font-black text-white mb-6 sm:mb-8 tracking-tighter leading-[0.95]"
               >
-                Start Your Free <br className="hidden sm:block" /><span className="text-blue-500">Checkup</span> Today.
+                Start Your <br className="hidden sm:block" /><span className="text-blue-500">Checkup</span> Today.
               </motion.h2>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
@@ -492,7 +492,7 @@ const Landing = () => {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-slate-400 text-base sm:text-lg mb-8 sm:mb-12 font-medium leading-relaxed"
               >
-                Join thousands of citizens who have benefited from free healthcare services. 
+                Join thousands of citizens who have benefited from near healthcare services. 
                 Geometric balance in public healthcare utility.
               </motion.p>
               <motion.div
