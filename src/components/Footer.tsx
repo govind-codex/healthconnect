@@ -71,7 +71,7 @@ const Footer: React.FC = () => {
           />
 
           <p className="text-[9px] font-medium text-slate-300 tracking-wider">
-            © {new Date().getFullYear()} • CREATED BY NIHAL
+            © {new Date().getFullYear()} • CREATED BY ARYAN
           </p>
         </motion.div>
       </motion.div>
