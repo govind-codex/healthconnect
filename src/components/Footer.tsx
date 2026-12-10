@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
         viewport={{ once: true, margin: '-50px' }}
         className="flex flex-col items-center gap-3"
       >
-        <motion.div variants={staggerItem} className="flex flex-col items-center gap-1">
+        {/* <motion.div variants={staggerItem} className="flex flex-col items-center gap-1">
           <h3 className="text-sm font-black uppercase tracking-[0.3em] text-slate-900">
             Nihal Goud
           </h3>
@@ -21,7 +21,7 @@ const Footer: React.FC = () => {
           <p className="text-[10px] uppercase font-bold text-blue-600 tracking-[0.15em]">
             Full Stack Developer & Product Designer
           </p>
-        </motion.div>
+        </motion.div> */}
 
         {/* <motion.div variants={staggerItem} className="flex items-center gap-5">
           <motion.a
@@ -71,7 +71,7 @@ const Footer: React.FC = () => {
           />
 
           <p className="text-[9px] font-medium text-slate-300 tracking-wider">
-            © {new Date().getFullYear()} • CREATED BY GOVIND
+            © {new Date().getFullYear()} • CREATED BY NIHAL
           </p>
         </motion.div>
       </motion.div>
